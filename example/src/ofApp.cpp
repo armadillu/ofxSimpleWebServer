@@ -7,7 +7,7 @@
 void ofApp::setup(){
 
 	ofAddListener(server.getRequestEvent(), this, &ofApp::onWebRequestAction);
-	server.setup(8080, 3);
+	server.setup(9098, 3);
 	server.startServer();
 
 }
